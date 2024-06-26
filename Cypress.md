@@ -10,3 +10,5 @@ Configuración de Cypress:
 - ```npx cypress open```  
 - Esto abrirá la interfaz de Cypress donde debe elegir la opcion de e2e integration, seguir los pasos de confguracion recomendados. 
 - Seleccionar la prueba en la carpeta cypress/integration el archivo 'addAlojamiento.spec.js'
+
+[Video Demostrativo de Cypress](https://drive.google.com/file/d/1RB6lSbVLasdugZJA_XtQ7qkSI7a72psB/view?usp=sharing)
